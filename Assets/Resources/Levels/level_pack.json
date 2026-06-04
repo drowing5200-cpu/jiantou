@@ -1,0 +1,238 @@
+{
+  "levels": [
+    {
+      "id": "level_01",
+      "title": "Open Lanes",
+      "hint": "Start by tapping an arrow with a clear route to the edge.",
+      "width": 4,
+      "height": 4,
+      "optimalSteps": 2,
+      "units": [
+        {
+          "id": "A",
+          "color": "#F05A40",
+          "direction": "right",
+          "head": { "x": 1, "y": 2 },
+          "tail": [
+            { "x": 0, "y": 2 }
+          ]
+        },
+        {
+          "id": "B",
+          "color": "#3498DB",
+          "direction": "up",
+          "head": { "x": 3, "y": 1 },
+          "tail": [
+            { "x": 3, "y": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level_02",
+      "title": "Break The Chain",
+      "hint": "One escape can free the entire lane for someone else.",
+      "width": 5,
+      "height": 5,
+      "optimalSteps": 3,
+      "units": [
+        {
+          "id": "A",
+          "color": "#2ECC71",
+          "direction": "up",
+          "head": { "x": 2, "y": 3 },
+          "tail": [
+            { "x": 2, "y": 2 }
+          ]
+        },
+        {
+          "id": "B",
+          "color": "#F1C40F",
+          "direction": "right",
+          "head": { "x": 1, "y": 2 },
+          "tail": [
+            { "x": 0, "y": 2 }
+          ]
+        },
+        {
+          "id": "C",
+          "color": "#9B59B6",
+          "direction": "left",
+          "head": { "x": 4, "y": 0 },
+          "tail": [
+            { "x": 4, "y": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level_03",
+      "title": "Cross Pressure",
+      "hint": "Clear the vertical blocker before the horizontal pair.",
+      "width": 6,
+      "height": 6,
+      "optimalSteps": 4,
+      "units": [
+        {
+          "id": "A",
+          "color": "#E67E22",
+          "direction": "up",
+          "head": { "x": 2, "y": 4 },
+          "tail": [
+            { "x": 2, "y": 3 },
+            { "x": 2, "y": 2 }
+          ]
+        },
+        {
+          "id": "B",
+          "color": "#3498DB",
+          "direction": "right",
+          "head": { "x": 1, "y": 3 },
+          "tail": [
+            { "x": 0, "y": 3 }
+          ]
+        },
+        {
+          "id": "C",
+          "color": "#E84393",
+          "direction": "left",
+          "head": { "x": 4, "y": 2 },
+          "tail": [
+            { "x": 5, "y": 2 }
+          ]
+        },
+        {
+          "id": "D",
+          "color": "#2ECC71",
+          "direction": "down",
+          "head": { "x": 5, "y": 5 },
+          "tail": [
+            { "x": 5, "y": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level_04",
+      "title": "False Start",
+      "hint": "Two arrows look free, but only one opens the rest cleanly.",
+      "width": 6,
+      "height": 6,
+      "optimalSteps": 5,
+      "units": [
+        {
+          "id": "A",
+          "color": "#F05A40",
+          "direction": "up",
+          "head": { "x": 3, "y": 4 },
+          "tail": [
+            { "x": 3, "y": 3 },
+            { "x": 3, "y": 2 }
+          ]
+        },
+        {
+          "id": "B",
+          "color": "#2D98DA",
+          "direction": "right",
+          "head": { "x": 1, "y": 3 },
+          "tail": [
+            { "x": 0, "y": 3 }
+          ]
+        },
+        {
+          "id": "C",
+          "color": "#F1C40F",
+          "direction": "left",
+          "head": { "x": 5, "y": 2 },
+          "tail": [
+            { "x": 5, "y": 1 }
+          ]
+        },
+        {
+          "id": "D",
+          "color": "#9B59B6",
+          "direction": "down",
+          "head": { "x": 2, "y": 1 },
+          "tail": [
+            { "x": 2, "y": 2 }
+          ]
+        },
+        {
+          "id": "E",
+          "color": "#27AE60",
+          "direction": "right",
+          "head": { "x": 4, "y": 5 },
+          "tail": [
+            { "x": 3, "y": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level_05",
+      "title": "Dense Exit",
+      "hint": "Read every lane. Tail segments are blockers too.",
+      "width": 7,
+      "height": 6,
+      "optimalSteps": 6,
+      "units": [
+        {
+          "id": "A",
+          "color": "#16A085",
+          "direction": "up",
+          "head": { "x": 3, "y": 4 },
+          "tail": [
+            { "x": 3, "y": 3 },
+            { "x": 3, "y": 2 }
+          ]
+        },
+        {
+          "id": "B",
+          "color": "#E67E22",
+          "direction": "right",
+          "head": { "x": 1, "y": 3 },
+          "tail": [
+            { "x": 0, "y": 3 }
+          ]
+        },
+        {
+          "id": "C",
+          "color": "#8E44AD",
+          "direction": "left",
+          "head": { "x": 5, "y": 2 },
+          "tail": [
+            { "x": 6, "y": 2 }
+          ]
+        },
+        {
+          "id": "D",
+          "color": "#F1C40F",
+          "direction": "down",
+          "head": { "x": 2, "y": 1 },
+          "tail": [
+            { "x": 2, "y": 2 }
+          ]
+        },
+        {
+          "id": "E",
+          "color": "#E74C3C",
+          "direction": "right",
+          "head": { "x": 5, "y": 5 },
+          "tail": [
+            { "x": 4, "y": 5 },
+            { "x": 3, "y": 5 }
+          ]
+        },
+        {
+          "id": "F",
+          "color": "#3498DB",
+          "direction": "up",
+          "head": { "x": 0, "y": 1 },
+          "tail": [
+            { "x": 0, "y": 0 }
+          ]
+        }
+      ]
+    }
+  ]
+}
